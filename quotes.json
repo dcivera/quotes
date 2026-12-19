@@ -950,5 +950,21 @@
     "source": "Blog Post entitled \"You’re making a big mistake\", December 8, 2026",
     "notes": "",
     "references":"https://linkwarden.civera.ca/preserved/82?format=4"
+  },
+  {
+    "id": 120,    
+    "quote": "Friends are the siblings God never gave us.",
+    "attribution": "Unknown",
+    "source": "",
+    "notes": "It is often attributed to Mencius, but I couldn't find any textual evidence. It is similar in spirit to Proverbs 18:24 (NKJV), \"But there is a friend who sticks closer than a brother.\"",
+    "references":""
+  } ,
+  {
+    "id": 121,    
+    "quote": "",
+    "attribution": "Jim Morrison",
+    "source": "Here's the original quote and its context. It is from an interview betwen Lizzie James and Jim Morrisson. \A true friend is someone who lets you have total freedom to be yourself-and especially to feel. Or not feel. Whatever you happen to be feeling at the moment is fine with them. That's what real love amounts to -- letting a person be what he really is ...\" Although the original paper is unavailable.",
+    "notes": "",
+    "references":""
   }
 ]
